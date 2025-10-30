@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 2 - Вкладена таблиця</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<table class="main-table task2-parent-table">
+    <caption>Друга таблиця, БАТЬКІВСЬКА</caption>
+    <tr>
+        <td class="cell w-1-2 h-all">1-2</td>
+        
+        <td class="cell w-3 h-all">3</td>
+    </tr>
+    
+    <tr>
+        <td class="cell w-4 h-r2">4</td>
+        
+        <td class="cell w-nest r-span-2 nest-container" rowspan="2">
+            
+            <table class="main-table nested-table task2-child-table">
+                <caption>Друга таблиця, ДОЧІРНЯ</caption>
+                
+                <tr>
+                    <td class="cell w-nest-col-1 h-all">1</td>
+                    <td class="cell w-nest-col-2 r-span-2" rowspan="2">2-5-8</td> 
+                    <td class="cell w-nest-col-3 h-all">3-6</td>
+                </tr>
+                
+                <tr>
+                    <td class="cell w-nest-col-1 h-4-7">4-7</td>
+                    <td class="cell w-nest-col-3 h-9">9</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    
+    <tr>
+        <td class="cell w-4 h-all">7</td>
+        </tr>
+</table>
+
+</body>
+</html>
